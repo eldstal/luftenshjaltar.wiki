@@ -1,5 +1,3 @@
-# Sandbox Escapes
-
 ## Homebrew shells
 [List](https://gtfobins.github.io/)
 
