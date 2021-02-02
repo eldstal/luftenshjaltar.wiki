@@ -33,7 +33,7 @@ Several techniques exist to prevent dynamic analysis. This section needs more in
 Apparently it's pretty common to mess with the byte-to-opcode mapping of Python and then embed your custom interpreter. 
 
 ## Self-modifying code
-### EXE packing
+#### EXE packing
 [Detect it Easy](https://github.com/horsicq/Detect-It-Easy) shows all kinds of info about binaries.
 
 [xvolkolak](http://ntinfo.biz/index.html#xvolkolak) emulates the processor to safely let the binary unpack itself.
