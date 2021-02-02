@@ -1,5 +1,3 @@
-# Evasion of security mechanisms
-
 ## NX bit
 ### `mprotect` shellcode to be executable
 NX binaries never have Write and eXecute permissions on the same memory page. If we can call `mprotect`, that can be adjusted.
