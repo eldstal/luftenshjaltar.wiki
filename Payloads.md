@@ -11,13 +11,13 @@ libc contains code to `execve("/bin/sh")` in several places. If you know the lib
 If you've got ROP control, maybe you can emulate a system call?
 
 
-### x86
+#### x86
 [x86 Syscalls](https://syscalls.w3challs.com/?arch=x86)
 
 Set `$eax` and find an `int 0x80` instruction to lift off!
 Arguments are in `$ebx`, `$ecx`, `$edx`, `$esi`.
 
-### x86_64
+#### x86_64
 [x86_64 Syscalls](https://blog.rchapman.org/posts/Linux_System_Call_Table_for_x86_64/)
 
 Making a system call is as easy as setting `$rax` and executing the `syscall` instruction.
@@ -26,7 +26,7 @@ Arguments are in `$rdi`, `$rsi`, `$rdx`.
 32-bit syscalls are also available, see [Evasion](Evasion#markdown-header-32-bit-syscalls) for more info about that.
 
 
-### Register control
+#### Register control
 The `ax` registers which control syscall number also happen to be the return value registers in the SystemV calling convention. If you control a `read()` before your ROP chain, for example, it will return the number of bytes read. Send it 11 bytes and you've lined yourself up for `execve()`!
 
 Alternatively, check out the Sigreturn syscall below to control _all_ the registers!
