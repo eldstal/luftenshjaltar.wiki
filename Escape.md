@@ -1,7 +1,9 @@
 ## Homebrew shells
-[List](https://gtfobins.github.io/)
+[List for *nix](https://gtfobins.github.io/)
 
-If the challenge is a homemade shell with some artificial limitations, gtfobins lists myriad ways to escape. These aren't vulnerabilities, per se, but intended functionality of applications that are commonly installed.
+[List for windows](https://lolbas-project.github.io/)
+
+If the challenge is a homemade shell with some artificial limitations, gtfobins and LOLBAS list myriad ways to escape. These aren't vulnerabilities, per se, but intended functionality of applications that are commonly installed.
 
 ## Python
 [Tell me more](https://book.hacktricks.xyz/misc/basic-python/bypass-python-sandboxes)
