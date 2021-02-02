@@ -1,0 +1,45 @@
+## General evaluation
+
+Here are some tools to identify stuff:
+
+- [Detect it Easy](https://github.com/horsicq/Detect-It-Easy)
+- [TrID](https://mark0.net/soft-trid-e.html)
+- [Polyfile](https://github.com/trailofbits/polyfile)
+- `file`
+- [binwalk](https://github.com/ReFirmLabs/binwalk)
+
+## Polyglots
+JAR is zip and zip can be combined with all kinds of stuff.
+
+[Polyfile](https://github.com/trailofbits/polyfile) can help map out files like this. Beware zip bombs, PDF bombs and the like, they can make output _explode_.
+
+
+
+## Fat binaries
+
+Windows PE can have a windows portion and a DOS portion in the same .exe. Usually the DOS part just prints a helpful message, but nothing prevents a narnia door to another world... [Rusty](https://ctftime.org/task/14642) is an example of this in the wild.
+
+Macintosh apps can be both Intel and PPC (and presumably ARM now).
+
+
+## Anti-debugging
+Several techniques exist to prevent dynamic analysis. This section needs more info on that.
+
+## Modified Python interpreter
+[Tell me more](https://medium.com/tenable-techblog/remapping-python-opcodes-67d79586bfd5)
+
+[Writeup](https://lkmidas.github.io/posts/justctf2020_writeups/#remap)
+
+Apparently it's pretty common to mess with the byte-to-opcode mapping of Python and then embed your custom interpreter. 
+
+## Self-modifying code
+### EXE packing
+[Detect it Easy](https://github.com/horsicq/Detect-It-Easy) shows all kinds of info about binaries.
+
+[xvolkolak](http://ntinfo.biz/index.html#xvolkolak) emulates the processor to safely let the binary unpack itself.
+
+`file` can identify UPX packing, and the [tool](https://github.com/upx/upx) can also unpack.
+
+[Helpful list](https://www.bttr-software.de/freesoft/arc2.htm#exepck) of DOS/Windows packers.
+
+[PEiD](https://www.aldeid.com/wiki/PEiD) can identify several DOS/Windows packers.
