@@ -43,3 +43,29 @@ Apparently it's pretty common to mess with the byte-to-opcode mapping of Python 
 [Helpful list](https://www.bttr-software.de/freesoft/arc2.htm#exepck) of DOS/Windows packers.
 
 [PEiD](https://www.aldeid.com/wiki/PEiD) can identify several DOS/Windows packers.
+
+## Custom tooling
+It can pay off, during bigger challenges, to write robust tools.
+
+[pwnlib](https://docs.pwntools.com/en/stable/) has excellent i/o facilities, on top of all the exploit development goodies.
+
+[gdb-peda](https://github.com/longld/peda) makes GDB a lot friendlier.
+
+### Custom GDB scripts
+It's surprisingly easy to implement your own GDB commands using the [python API](https://sourceware.org/gdb/onlinedocs/gdb/Python-API.html):
+
+```python
+import os
+
+class MyCMD (gdb.Command):
+  """Implements the run_my_stuff command, which will be available at the gdb prompt"""
+
+  def__init__(self):
+    super(MyCMD, self).__init__("run_my_stuff", gdb.COMMAND_USER)
+
+  def invoke(self, arg, from_tty):
+    gdb.execute("info breakpoints")
+    rax = gdb.parse_and_eval("$rax")
+
+MyCMD()
+```
