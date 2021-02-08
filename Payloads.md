@@ -5,6 +5,26 @@
 
 libc contains code to `execve("/bin/sh")` in several places. If you know the libc in use and its loaded base address (see [ASLR](Evasion#markdown-header-aslr)), you can just jump there.
 
+## ROP techniques
+[Exercises](https://ropemporium.com/)
+
+Tools:
+- [AngROP](https://github.com/angr/angrop)
+- [ROPgadget](https://github.com/JonathanSalwan/ROPgadget)
+
+### Ret2CSU
+[Tell me more](https://www.rootnetsec.com/ropemporium-ret2csu/)
+
+*TODO: Learn about this*
+
+### Ret2ld-resolve
+[Tell me more](https://ir0nstone.gitbook.io/notes/types/stack/ret2dlresolve)
+
+[Tool](https://docs.pwntools.com/en/stable/rop/ret2dlresolve.html)
+
+*TODO: Learn about this*
+
+
 ## Syscall cobbling
 [Linux syscalls](https://syscalls.w3challs.com/)
 
