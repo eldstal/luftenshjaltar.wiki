@@ -34,6 +34,8 @@ The top of `.plt` is a stub which calls `dl-resolve`, and takes an index into th
 2. ROP into `dl-resolve` with a well-chosen table index (overflow the existing `STRTAB` into our fake buffer)
 3. `dl-resolve` will go find `system` and call it for us!
 
+**Danger**
+We've seen at least one instance where the ROP chain needs to be properly aligned. If your target crashes in `system()` or whatever, try adding one or two or three `ret;` gadgets. It may help.
 
 ## Syscall cobbling
 [Linux syscalls](https://syscalls.w3challs.com/)
