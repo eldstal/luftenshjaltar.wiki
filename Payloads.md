@@ -15,7 +15,6 @@ Tools:
 
 Good to know:
 - `call` on x86-64 requires a 16-byte aligned stack. Not always an issue, but it can be. Pad your ROP chain.
--
 
 ### Ret2CSU
 [Tell me more](https://www.rootnetsec.com/ropemporium-ret2csu/)
