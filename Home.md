@@ -1,11 +1,12 @@
 # Binary exploitation
-[Attack Vectors](Vectors)
+[Attack Vectors](Vectors) to gain control of the instruction pointer
 
-[Evasion of Security Mechanisms](Evasion)
+[Evasion](Evasion) of Security Mechanisms.
+
+[Payloads](Payloads) for when you've gained control.
 
 [Heap Shenanigans](Heap)
 
-[Stuff to Run](Payloads)
 
 # Other stuff
 [Sandbox Escape](Escape)
