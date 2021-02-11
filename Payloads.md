@@ -18,11 +18,21 @@ Tools:
 *TODO: Learn about this*
 
 ### Ret2ld-resolve
-[Tell me more](https://ir0nstone.gitbook.io/notes/types/stack/ret2dlresolve)
+[Tell me more](https://gist.github.com/ricardo2197/8c7f6f5b8950ed6771c1cd3a116f7e62)
+
+[Tell me not enough](https://ir0nstone.gitbook.io/notes/types/stack/ret2dlresolve)
 
 [Tool](https://docs.pwntools.com/en/stable/rop/ret2dlresolve.html)
 
-*TODO: Learn about this*
+`.got` is populated by the linker (ld) on demand, when a `.plt` function is called for the first time.
+
+Lookups are performed using some giant tables (`JMPREL`, `SYMTAB`, `STRTAB`), and _string_ matching in these tables.
+
+The top of `.plt` is a stub which calls `dl-resolve`, and takes an index into these tables as a parameter.
+
+1. Write a fake `SYMTAB` and `STRTAB` somewhere, containing an entry for `"system"`
+2. ROP into `dl-resolve` with a well-chosen table index (overflow the existing `STRTAB` into our fake buffer)
+3. `dl-resolve` will go find `system` and call it for us!
 
 
 ## Syscall cobbling
