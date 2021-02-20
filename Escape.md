@@ -5,6 +5,18 @@
 
 If the challenge is a homemade shell with some artificial limitations, gtfobins and LOLBAS list myriad ways to escape. These aren't vulnerabilities, per se, but intended functionality of applications that are commonly installed.
 
+## Bash
+[Good ideas](https://wiki.bash-hackers.org)
+
+[List of parameter expansions](https://wiki.bash-hackers.org/syntax/pe)
+
+### Forbidden strings
+```sh
+${NOSUCHVAR:-fla}${NOSUCHVAR:-g.txt}    # expands to flag.txt
+```
+
+### Stars aren't the only wildcard
+
 ## Python
 [Tell me more](https://book.hacktricks.xyz/misc/basic-python/bypass-python-sandboxes)
 
