@@ -16,6 +16,11 @@ ${NOSUCHVAR:-fla}${NOSUCHVAR:-g.txt}    # expands to flag.txt
 ```
 
 ### Stars aren't the only wildcard
+```sh
+fla?.txt
+fl{a,A}g.txt
+fl[a-z]g.txt
+```
 
 ## Python
 [Tell me more](https://book.hacktricks.xyz/misc/basic-python/bypass-python-sandboxes)
