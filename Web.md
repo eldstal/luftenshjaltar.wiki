@@ -1,0 +1,7 @@
+## JWT
+
+### Public key mixup
+[Tell me more](https://blog.silentsignal.eu/2021/02/08/abusing-jwt-public-keys-without-the-public-key/)
+[Tool](https://github.com/silentsignal/rsa_sign2n)
+
+If a JWT uses RS256, the backend can be tricked into validating with HS256 instead. A HS256 JWT is signed with the _public_ key, which can perhaps be deduced from a few samples of RS256 JWTs.
