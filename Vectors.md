@@ -5,6 +5,26 @@ Not much else to say about that.
 ## Overwrite some application function pointer
 If the code itself using func pointers, nuke them.
 
+## vtable shenanigans
+### Forged C++ object
+Every C++ object start with a `vtable` pointer. If you can control the vtable pointer, you can run whatever function you want.
+
+* Corrupt an object pointer to point to **your** vtable pointer.
+* Corrupt an object in memory to overwrite the vtable pointer itself.
+
+### vtables of `FILE*` objects
+[Tell me more](https://dhavalkapil.com/blogs/FILE-Structure-Exploitation/)
+
+[A broken writeup](https://blog.jsec.xyz/ctf-write-up/2021/01/03/TetCTF-babyformat-write-up.html)
+
+The opaque `FILE*` type points to an internal object which has a vtable-ish thing.
+
+### vtables of stdin/stdout/stderr
+[Tell me more](https://github.com/mehQQ/public_writeup/tree/master/0ctf2017/engineOnline)
+
+There are some function pointers here, which get called to clean up after closing the streams. This may be the same as `FILE*` above, not sure.
+
+
 ## Overwrite a function pointer in .got.plt
 [Tell me more](https://systemoverlord.com/2017/03/19/got-and-plt-for-pwning.html)
 
@@ -24,18 +44,6 @@ if `exit()` is ever called, glibc invokes a set of functions called exit handler
 [Patch](https://github.com/bminor/glibc/commit/4e8a6346cd3da2d88bbad745a1769260d36f2783#diff-379a18f5e20efd52728e4cff64ba0f11a3b17e80f935902205e073e0b0baa141)
 
 glibc before 2.28 had some function pointers which were called by various file handling functions (see patch above) and printf derivates. They were never anything other than `malloc` and `free` or `NULL`, so the devs removed the pointer magic.
-
-## vtables of `FILE*` objects
-[Tell me more](https://dhavalkapil.com/blogs/FILE-Structure-Exploitation/)
-
-[A broken writeup](https://blog.jsec.xyz/ctf-write-up/2021/01/03/TetCTF-babyformat-write-up.html)
-
-The opaque `FILE*` type points to an internal object which has a vtable-ish thing.
-
-## vtables of stdin/stdout/stderr
-[Tell me more](https://github.com/mehQQ/public_writeup/tree/master/0ctf2017/engineOnline)
-
-There are some function pointers here, which get called to clean up after closing the streams. This may be the same as `FILE*` above, not sure.
 
 
 ## Function pointers used by `_call_tls_dtors`
