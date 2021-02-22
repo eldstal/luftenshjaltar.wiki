@@ -12,6 +12,8 @@ Every C++ object start with a `vtable` pointer. If you can control the vtable po
 * Corrupt an object pointer to point to **your** vtable pointer.
 * Corrupt an object in memory to overwrite the vtable pointer itself.
 
+[This writeup](https://gist.github.com/farazsth98/19cc2268311e248502168b1eb52502f9) shows how a Use-After-Free bug can be exploited this way.
+
 ### vtables of `FILE*` objects
 [Tell me more](https://dhavalkapil.com/blogs/FILE-Structure-Exploitation/)
 
