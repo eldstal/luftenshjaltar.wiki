@@ -12,6 +12,8 @@
 [Web](Web)
 
 # Other stuff
+[Hints](Hints) of what the challenge author intends
+
 [Sandbox Escape](Escape)
 
 [Reverse Engineering](Reversing)
