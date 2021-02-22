@@ -1,4 +1,4 @@
-CTF challenges are usually pretty close to minimal working examples of some specific exploit. Here are some things to look out for, and what avenues they may open
+CTF challenges are usually pretty close to minimal working examples of some specific exploit. Here are some things to look out for, and what avenues they may open.
 
 ### User controlled `malloc()` and `free()`
 [Tell me more](Heap)
@@ -19,7 +19,7 @@ Containers do dynamic allocation in the background. Pointers to their internals 
 A method call on an object pointer has to go via the vtable, which may be modifiable. If the call has an oddly specific signature (say, dereferences a pointer?), this is a useful gadget for a hijacked vtable.
 
 ### `fork()`
-If some protection is enabled in the child process (for example, seccomp), you may be able to break into the parent process somehow to evade it. Do they communicate?
+If some protection is enabled in the child process (for example, seccomp), you may be able to break into the parent process somehow to evade it. Do they communicate? Shared file descriptors? Shared memory? Pipes?
 
 ### `printf()` on non-constant format
 There's no reason to `printf(user_input)` unless you're opening up for a format string exploit.
