@@ -1,29 +1,29 @@
 CTF challenges are usually pretty close to minimal working examples of some specific exploit. Here are some things to look out for, and what avenues they may open.
 
-### User controlled `malloc()` and `free()`
+#### User controlled `malloc()` and `free()`
 [Tell me more](Heap)
 
 There's no reason to allow this if it isn't for heap manipulation.
 
-### pthreads
+#### pthreads
 [Tell me more](Vectors)
 
 New threads get their stack allocated with mmap, and it may or may not be possible to double-free your way to controlling that space.
 
-### C++ containers mixed with pointers
+#### C++ containers mixed with pointers
 [Tell me more](Vectors)
 
 Containers do dynamic allocation in the background. Pointers to their internals don't stay valid.
 
-### Method calls with odd signatures
+#### Method calls with odd signatures
 A method call on an object pointer has to go via the vtable, which may be modifiable. If the call has an oddly specific signature (say, dereferences a pointer?), this is a useful gadget for a hijacked vtable.
 
-### `fork()`
+#### `fork()`
 If some protection is enabled in the child process (for example, seccomp), you may be able to break into the parent process somehow to evade it. Do they communicate? Shared file descriptors? Shared memory? Pipes?
 
-### `printf()` on non-constant format
+#### `printf()` on non-constant format
 There's no reason to `printf(user_input)` unless you're opening up for a format string exploit.
 
-### `system()` imported from libc
+#### `system()` imported from libc
 OK, this one is pretty obvious. It's not a way in, but it's a pretty useful gadget for a payload.
 
