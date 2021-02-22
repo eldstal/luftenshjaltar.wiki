@@ -5,7 +5,7 @@ Not much else to say about that.
 ## Overwrite some application function pointer
 If the code itself using func pointers, nuke them.
 
-## vtable shenanigans
+## vtable techniques
 ### Forged C++ object
 Every C++ object start with a `vtable` pointer. If you can control the vtable pointer, you can run whatever function you want.
 
