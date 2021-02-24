@@ -33,6 +33,9 @@ There are some function pointers here, which get called to clean up after closin
 If the binary lacks **FULL** RELRO, `.got.plt` is writable. It's only used on the very first call to a library function, so the sploit needs to overwrite an unused call and trigger it later. 
 You may only need to overwrite the least-significant bytes, depending on where you want to go.
 
+## Threads have their own .got.plt, it seems.
+[Tell me more](https://ctftime.org/writeup/18768)
+
 
 ## glibc exit handlers
 [Tell me more](https://m101.github.io/binholic/2017/05/20/notes-on-abusing-exit-handlers.html)
