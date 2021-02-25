@@ -17,6 +17,8 @@ Every C++ object start with a `vtable` pointer. If you can control the vtable po
 ### vtables of `FILE*` objects
 [Tell me more](https://dhavalkapil.com/blogs/FILE-Structure-Exploitation/)
 
+[A writeup](https://ctftime.org/writeup/18765)
+
 [A broken writeup](https://blog.jsec.xyz/ctf-write-up/2021/01/03/TetCTF-babyformat-write-up.html)
 
 The opaque `FILE*` type points to an internal object which has a vtable-ish thing.
