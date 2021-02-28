@@ -1,5 +1,5 @@
 # Binary exploitation
-[Attack Vectors](Vectors) to gain control of the instruction pointer
+[Attack Vectors](Vectors) to gain control of the instruction pointer.
 
 [Evasion](Evasion) of Security Mechanisms.
 
@@ -11,8 +11,10 @@
 # Web
 [Web](Web)
 
+[Format](Formats) fuckery.
+
 # Other stuff
-[Hints](Hints) of what the challenge author intends
+[Hints](Hints) of what the challenge author intends.
 
 [Sandbox Escape](Escape)
 
