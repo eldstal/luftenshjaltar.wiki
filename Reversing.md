@@ -14,7 +14,6 @@ JAR is zip and zip can be combined with all kinds of stuff.
 [Polyfile](https://github.com/trailofbits/polyfile) can help map out files like this. Beware zip bombs, PDF bombs and the like, they can make output _explode_.
 
 
-
 ## Fat binaries
 
 Windows PE can have a windows portion and a DOS portion in the same .exe. Usually the DOS part just prints a helpful message, but nothing prevents a narnia door to another world... [Rusty](https://ctftime.org/task/14642) is an example of this in the wild.
@@ -24,6 +23,11 @@ Macintosh apps can be both Intel and PPC (and presumably ARM now).
 
 ## Anti-debugging
 Several techniques exist to prevent dynamic analysis. This section needs more info on that.
+
+## Hidden code
+[Tell me more](http://blog.k3170makan.com/2018/10/introduction-to-elf-format-part-v.html)
+
+There are a few mechanisms to run code before `main()` gets invoked. Look for `_init_array` (called by `__libc_start_main`) and the even sneakier `_preinit_array` (invoked by the loader). Try `LD_DEBUG=all` to see what `ld` is up to.
 
 ## Modified Python interpreter
 [Tell me more](https://medium.com/tenable-techblog/remapping-python-opcodes-67d79586bfd5)
