@@ -7,7 +7,7 @@ If the code itself using func pointers, nuke them.
 
 ## vtable techniques
 ### Forged C++ object
-Every C++ object start with a `vtable` pointer. If you can control the vtable pointer, you can run whatever function you want.
+C++ objects with inheritances start with a `vtable` pointer. If you can control the vtable pointer, you can run whatever function you want.
 
 * Corrupt an object pointer to point to **your** vtable pointer.
 * Corrupt an object in memory to overwrite the vtable pointer itself.
@@ -29,6 +29,14 @@ The opaque `FILE*` type points to an internal object which has a vtable-ish thin
 There are some function pointers here, which get called to clean up after closing the streams. This may be the same as `FILE*` above, not sure.
 
 
+### Function pointers in `__IO_STR_FIELDS`
+[Tell me more](https://sourceware.org/bugzilla/show_bug.cgi?id=23236)
+
+[Patch](https://github.com/bminor/glibc/commit/4e8a6346cd3da2d88bbad745a1769260d36f2783#diff-379a18f5e20efd52728e4cff64ba0f11a3b17e80f935902205e073e0b0baa141)
+
+glibc before 2.28 had some function pointers which were called by various file handling functions (see patch above) and printf derivates. They were never anything other than `malloc` and `free` or `NULL`, so the devs removed the pointer magic.
+
+
 ## Overwrite a function pointer in .got.plt
 [Tell me more](https://systemoverlord.com/2017/03/19/got-and-plt-for-pwning.html)
 
@@ -45,12 +53,6 @@ You may only need to overwrite the least-significant bytes, depending on where y
 if `exit()` is ever called, glibc invokes a set of functions called exit handlers. Check out the implementation of `exit()` for a pointer to `__run_exit_handlers` and the function list it uses.
 
 
-## Function pointers in `__IO_STR_FIELDS`
-[Tell me more](https://sourceware.org/bugzilla/show_bug.cgi?id=23236)
-
-[Patch](https://github.com/bminor/glibc/commit/4e8a6346cd3da2d88bbad745a1769260d36f2783#diff-379a18f5e20efd52728e4cff64ba0f11a3b17e80f935902205e073e0b0baa141)
-
-glibc before 2.28 had some function pointers which were called by various file handling functions (see patch above) and printf derivates. They were never anything other than `malloc` and `free` or `NULL`, so the devs removed the pointer magic.
 
 
 ## Function pointers used by `_call_tls_dtors`
