@@ -16,7 +16,7 @@ New threads get their stack allocated with mmap, and it may or may not be possib
 Containers do dynamic allocation in the background. Pointers to their internals don't stay valid.
 
 #### Method calls with odd signatures
-A method call on an object pointer has to go via the vtable, which may be modifiable. If the call has an oddly specific signature (say, dereferences a pointer?), this is a useful gadget for a hijacked vtable.
+A method call on an object pointer may be resolved via a vtable, which may be modifiable. If the call has an oddly specific signature (say, dereferences a pointer?), this is a useful gadget for a hijacked vtable.
 
 #### `fork()`
 If some protection is enabled in the child process (for example, seccomp), you may be able to break into the parent process somehow to evade it. Do they communicate? Shared file descriptors? Shared memory? Pipes?
