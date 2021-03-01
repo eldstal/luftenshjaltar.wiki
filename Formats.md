@@ -1,10 +1,13 @@
 Various data formats have their own quirks.
 
+A couple of things to look out for:
+  1. Is any data parsed multiple times, using different methods?
+  2. Is any of the data part of a _turing complete configuration language_ ?
 
 ## JSON
 [Tell me more](https://labs.bishopfox.com/tech-blog/an-exploration-of-json-interoperability-vulnerabilities)
 
-Different parsers deal with special cases differently. Perhaps if an app uses one library for parsing and a different for parsing+validation, you can bypass validation by duplicating keys?
+Different parsers deal with special cases differently. Perhaps if an app uses one library for parsing and a different one for parsing+validation, you can bypass validation by duplicating keys?
 
 ## XML
 Different XML-based formats have their own cavities.
