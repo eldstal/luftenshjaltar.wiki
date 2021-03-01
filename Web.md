@@ -1,5 +1,7 @@
 ## JWT
 
+[Tool](https://github.com/ticarpi/jwt_tool)
+
 ### Public key mixup
 [Tell me more](https://blog.silentsignal.eu/2021/02/08/abusing-jwt-public-keys-without-the-public-key/)
 
