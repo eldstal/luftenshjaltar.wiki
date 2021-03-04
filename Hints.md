@@ -27,3 +27,5 @@ There's no reason to `printf(user_input)` unless you're opening up for a format 
 #### `system()` imported from libc
 OK, this one is pretty obvious. It's not a way in, but it's a pretty useful gadget for a payload.
 
+#### `union` types
+If the program appears to use unions (i.e. an `int` sharing the space of a `char*` in a structure, for example), this opens up for type confusion.
