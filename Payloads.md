@@ -46,12 +46,6 @@ The top of `.plt` is a stub which calls `dl-resolve`, and takes an index into th
 
 If you've got ROP control, maybe you can emulate a system call?
 
-### Lesser-known syscalls
-If there's a blocklist, here are some less obvious tricks:
-
-* `arch_prctl` can be used for an arbitrary write ([Tell me more](https://ctftime.org/writeup/18792))
-* `brk` can be used to find the address of the heap ([Tell me more](https://ctftime.org/writeup/18792))
-
 #### x86
 [x86 Syscalls](https://syscalls.w3challs.com/?arch=x86)
 
@@ -66,6 +60,11 @@ Arguments are in `$rdi`, `$rsi`, `$rdx`.
 
 32-bit syscalls are also available, see [Evasion](Evasion#markdown-header-32-bit-syscalls) for more info about that.
 
+#### Lesser-known syscalls
+If there's a blocklist, here are some less obvious tricks:
+
+* `arch_prctl` can be used for an arbitrary write ([Tell me more](https://ctftime.org/writeup/18792))
+* `brk` can be used to find the address of the heap ([Tell me more](https://ctftime.org/writeup/18792))
 
 #### Register control
 The `ax` registers which control syscall number also happen to be the return value registers in the SystemV calling convention. If you control a `read()` before your ROP chain, for example, it will return the number of bytes read. Send it 11 bytes and you've lined yourself up for `execve()`!
