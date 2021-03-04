@@ -46,6 +46,11 @@ The top of `.plt` is a stub which calls `dl-resolve`, and takes an index into th
 
 If you've got ROP control, maybe you can emulate a system call?
 
+### Lesser-known syscalls
+If there's a blocklist, here are some less obvious tricks:
+
+* `arch_prctl` can be used for an arbitrary write ([Tell me more](https://ctftime.org/writeup/18792))
+* `brk` can be used to find the address of the heap ([Tell me more](https://ctftime.org/writeup/18792))
 
 #### x86
 [x86 Syscalls](https://syscalls.w3challs.com/?arch=x86)
