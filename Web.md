@@ -13,6 +13,9 @@ If a JWT uses RS256, the backend can be tricked into validating with HS256 inste
 * [byp4xx](https://github.com/lobuhi/byp4xx)
 * [4-ZERO-3](https://github.com/Dheerajmadhukar/4-ZERO-3)
 
+## WAF
+### Identification
+* [wafalyzer](https://github.com/NeuraLegion/wafalyzer)
 
 ## NoSQL injection
 [Tool](https://github.com/Charlie-belmer/nosqli)
