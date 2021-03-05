@@ -37,7 +37,9 @@ statistics.random._os._execvpe("/bin/sh", [], {})
 ## Docker
 [deepce](https://github.com/stealthcopter/deepce/), a vulnerability scanner.
 
-[Grype](https://github.com/anchore/grype), a vulnerability scanner.
+[grype](https://github.com/anchore/grype), a vulnerability scanner.
+
+[WhaleScan](https://github.com/nccgroup/whalescan), scans windows containers.
 
 ## Electron
 
