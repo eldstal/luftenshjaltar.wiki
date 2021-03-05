@@ -9,6 +9,13 @@
 
 If a JWT uses RS256, the backend can be tricked into validating with HS256 instead. A HS256 JWT is signed with the _public_ key, which can perhaps be deduced from a few samples of RS256 JWTs.
 
+## HTTP Response Splitting
+[Tell me more](https://owasp.org/www-community/attacks/HTTP_Response_Splitting)
+
+[Tool] (https://github.com/ryandamour/crlfmap)
+
+**TODO**: What is this?
+
 ## 40x bypassing
 * [byp4xx](https://github.com/lobuhi/byp4xx)
 * [4-ZERO-3](https://github.com/Dheerajmadhukar/4-ZERO-3)
