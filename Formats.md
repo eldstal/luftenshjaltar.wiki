@@ -19,3 +19,6 @@ Different XML-based formats have their own cavities.
 
 Even something this simple has multiple dialects and varieties. Mess around with whitespace and separators and quotes.
 
+## URL
+
+[Domain names](https://twitter.com/s0md3v/status/1354733673069694978?s=19) can't contain underscores, except that subdomains certainly can. Neat.
