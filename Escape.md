@@ -36,3 +36,8 @@ statistics.random._os._execvpe("/bin/sh", [], {})
 
 ## Docker
 [Tool](https://github.com/stealthcopter/deepce/)
+
+
+## Electron
+
+[view-source:](https://twitter.com/HusseiN98D/status/1325464364569276417) isn't necessarily blocked like `file://` is. Perhaps the app even uses its own [custom URI scheme](https://twitter.com/zer0pwn/status/1325581291060826112)?
