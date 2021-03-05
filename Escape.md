@@ -35,8 +35,9 @@ statistics.random._os._execvpe("/bin/sh", [], {})
 ```
 
 ## Docker
-[Tool](https://github.com/stealthcopter/deepce/)
+[deepce](https://github.com/stealthcopter/deepce/), a vulnerability scanner.
 
+[Grype](https://github.com/anchore/grype), a vulnerability scanner.
 
 ## Electron
 
