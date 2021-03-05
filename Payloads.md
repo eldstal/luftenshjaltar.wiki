@@ -77,3 +77,8 @@ Alternatively, check out the Sigreturn syscall below to control _all_ the regist
 [Tool](https://docs.pwntools.com/en/stable/rop/srop.html)
 
 If you can push to the stack and execute syscall 15, you can control all the registers at once. Neat.
+
+
+## Reverse shells
+[Reverse Shell Generator](https://weibell.github.io/reverse-shell-generator/)
+
