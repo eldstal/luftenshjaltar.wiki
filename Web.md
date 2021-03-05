@@ -18,8 +18,6 @@ If a JWT uses RS256, the backend can be tricked into validating with HS256 inste
 [Tool](https://github.com/Charlie-belmer/nosqli)
 
 ## Exposed git data
-[GitTools](https://github.com/internetwache/GitTools)
-
-[gitjacker](https://github.com/liamg/gitjacker)
-
-[git-dumper](https://github.com/arthaud/git-dumper)
+* [GitTools](https://github.com/internetwache/GitTools)
+* [gitjacker](https://github.com/liamg/gitjacker)
+* [git-dumper](https://github.com/arthaud/git-dumper)
