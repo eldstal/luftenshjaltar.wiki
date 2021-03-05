@@ -12,7 +12,7 @@ If a JWT uses RS256, the backend can be tricked into validating with HS256 inste
 ## HTTP Response Splitting
 [Tell me more](https://owasp.org/www-community/attacks/HTTP_Response_Splitting)
 
-[Tool] (https://github.com/ryandamour/crlfmap)
+[Tool](https://github.com/ryandamour/crlfmap)
 
 **TODO**: What is this?
 
