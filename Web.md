@@ -1,6 +1,7 @@
 ## Enumeration
 * robots.txt
 * .htaccess
+* API endpoints called by javascript/etc
 
 ## Sneaky techniquy
 * Does the server support `HTTP PUT`?
