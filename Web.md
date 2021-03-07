@@ -27,7 +27,7 @@ If a JWT uses RS256, the backend can be tricked into validating with HS256 inste
 
 [Tool](https://github.com/dwisiswant0/crlfuzz)
 
-**TODO**: What is this?
+Unvalidated user input leaks into the early parts of a HTTP response. The attacker can inject CRLF, allowing them to control the rest of the response, including additional headers and content.
 
 ## 40x bypassing
 * [byp4xx](https://github.com/lobuhi/byp4xx)
