@@ -24,6 +24,10 @@ If some protection is enabled in the child process (for example, seccomp), you m
 #### `printf()` on non-constant format
 There's no reason to `printf(user_input)` unless you're opening up for a format string exploit.
 
+#### `scanf()`
+* `%s` lacks bounds checking
+* `%f` and friends will leave the value uninitialized if you pass `-` or `+`.
+
 #### `system()` imported from libc
 OK, this one is pretty obvious. It's not a way in, but it's a pretty useful gadget for a payload.
 
