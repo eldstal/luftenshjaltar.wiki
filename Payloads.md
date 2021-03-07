@@ -1,6 +1,5 @@
 ## The "Magic Gadget"
-[Tell me more](https://0xabe.io/howto/exploit/2016/03/30/Radare2-of-the-Lost-Magic-Gadget.html)
-
+[Tell me more](https://0xabe.io/howto/exploit/2016/03/30/Radare2-of-the-Lost-Magic-Gadget.html)  
 [Tool](https://github.com/david942j/one_gadget)
 
 libc contains code to `execve("/bin/sh")` in several places. If you know the libc in use and its loaded base address (see [ASLR](Evasion#markdown-header-aslr)), you can just jump there.
@@ -9,9 +8,9 @@ libc contains code to `execve("/bin/sh")` in several places. If you know the lib
 [Exercises](https://ropemporium.com/)
 
 Tools:
-- [AngROP](https://github.com/angr/angrop)
-- [ROPgadget](https://github.com/JonathanSalwan/ROPgadget)
-- [pwn.ROP](https://docs.pwntools.com/en/stable/rop/rop.html)
+* [AngROP](https://github.com/angr/angrop)
+* [ROPgadget](https://github.com/JonathanSalwan/ROPgadget)
+* [pwn.ROP](https://docs.pwntools.com/en/stable/rop/rop.html)
 
 Good to know:
 - `call` on x86-64 requires a 16-byte aligned stack. Not always an issue, but it can be. Pad your ROP chain.
@@ -22,10 +21,8 @@ Good to know:
 *TODO: Learn about this*
 
 ### Ret2ld-resolve
-[Tell me more](https://gist.github.com/ricardo2197/8c7f6f5b8950ed6771c1cd3a116f7e62)
-
-[Tell me not enough](https://ir0nstone.gitbook.io/notes/types/stack/ret2dlresolve)
-
+[Tell me more](https://gist.github.com/ricardo2197/8c7f6f5b8950ed6771c1cd3a116f7e62)  
+[Tell me not enough](https://ir0nstone.gitbook.io/notes/types/stack/ret2dlresolve)  
 [Tool](https://docs.pwntools.com/en/stable/rop/ret2dlresolve.html)
 
 `.got` is populated by the linker (ld) on demand, when a `.plt` function is called for the first time.
@@ -72,8 +69,7 @@ The `ax` registers which control syscall number also happen to be the return val
 Alternatively, check out the Sigreturn syscall below to control _all_ the registers!
 
 ## Sigreturn Oriented Programming
-[Tell me more](https://translate.google.com/translate?sl=auto&tl=en&u=https://firmianay.gitbooks.io/ctf-all-in-one/content/doc/6.1.4_pwn_backdoorctf2017_fun_signals.html)
-
+[Tell me more](https://translate.google.com/translate?sl=auto&tl=en&u=https://firmianay.gitbooks.io/ctf-all-in-one/content/doc/6.1.4_pwn_backdoorctf2017_fun_signals.html)  
 [Tool](https://docs.pwntools.com/en/stable/rop/srop.html)
 
 If you can push to the stack and execute syscall 15, you can control all the registers at once. Neat.
