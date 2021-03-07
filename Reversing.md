@@ -16,7 +16,7 @@ JAR is zip and zip can be combined with all kinds of stuff.
 
 ## Fat binaries
 
-Windows PE can have a windows portion and a DOS portion in the same .exe. Usually the DOS part just prints a helpful message, but nothing prevents a narnia door to another world... [Rusty](https://ctftime.org/task/14642) is an example of this in the wild.
+Windows PE can have a windows portion and a DOS portion in the same .exe. Usually the DOS part just prints a helpful message, but nothing prevents a narnia door to another world... [Rusty from justCTF2020](https://ctftime.org/task/14642) is an example of this in the wild.
 
 Macintosh apps can be both Intel and PPC (and presumably ARM now).
 
@@ -30,29 +30,23 @@ Several techniques exist to prevent dynamic analysis. This section needs more in
 There are a few mechanisms to run code before `main()` gets invoked. Look for `_init_array` (called by `__libc_start_main`) and the even sneakier `_preinit_array` (invoked by the loader). Try `LD_DEBUG=all` to see what `ld` is up to.
 
 ## Modified Python interpreter
-[Tell me more](https://medium.com/tenable-techblog/remapping-python-opcodes-67d79586bfd5)
-
+[Tell me more](https://medium.com/tenable-techblog/remapping-python-opcodes-67d79586bfd5)  
 [Writeup](https://lkmidas.github.io/posts/justctf2020_writeups/#remap)
 
 Apparently it's pretty common to mess with the byte-to-opcode mapping of Python and then embed your custom interpreter. 
 
 ## Self-modifying code
 #### EXE packing
-[Detect it Easy](https://github.com/horsicq/Detect-It-Easy) shows all kinds of info about binaries.
-
-[xvolkolak](http://ntinfo.biz/index.html#xvolkolak) emulates the processor to safely let the binary unpack itself.
-
-`file` can identify UPX packing, and the [tool](https://github.com/upx/upx) can also unpack.
-
-[Helpful list](https://www.bttr-software.de/freesoft/arc2.htm#exepck) of DOS/Windows packers.
-
+[Detect it Easy](https://github.com/horsicq/Detect-It-Easy) shows all kinds of info about binaries.  
+[xvolkolak](http://ntinfo.biz/index.html#xvolkolak) emulates the processor to safely let the binary unpack itself.  
+`file` can identify UPX packing, and the [tool](https://github.com/upx/upx) can also unpack.  
+[Helpful list](https://www.bttr-software.de/freesoft/arc2.htm#exepck) of DOS/Windows packers.  
 [PEiD](https://www.aldeid.com/wiki/PEiD) can identify several DOS/Windows packers.
 
 ## Custom tooling
 It can pay off, during bigger challenges, to write robust tools.
 
-[pwnlib](https://docs.pwntools.com/en/stable/) has excellent i/o facilities, on top of all the exploit development goodies.
-
+[pwnlib](https://docs.pwntools.com/en/stable/) has excellent i/o facilities, on top of all the exploit development goodies.  
 [gdb-peda](https://github.com/longld/peda) makes GDB a lot friendlier.
 
 ### Custom GDB scripts
