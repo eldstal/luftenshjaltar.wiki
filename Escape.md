@@ -1,13 +1,11 @@
 ## Homebrew shells
-[List for *nix](https://gtfobins.github.io/)
-
+[List for *nix](https://gtfobins.github.io/)  
 [List for windows](https://lolbas-project.github.io/)
 
 If the challenge is a homemade shell with some artificial limitations, gtfobins and LOLBAS list myriad ways to escape. These aren't vulnerabilities, per se, but intended functionality of applications that are commonly installed.
 
 ## Bash
-[Good ideas](https://wiki.bash-hackers.org)
-
+[Good ideas](https://wiki.bash-hackers.org)  
 [List of parameter expansions](https://wiki.bash-hackers.org/syntax/pe)
 
 ### Forbidden strings
@@ -35,12 +33,9 @@ statistics.random._os._execvpe("/bin/sh", [], {})
 ```
 
 ## Docker
-[deepce](https://github.com/stealthcopter/deepce/), a vulnerability scanner.
-
-[grype](https://github.com/anchore/grype), a vulnerability scanner.
-
-[WhaleScan](https://github.com/nccgroup/whalescan), scans windows containers.
+* [deepce](https://github.com/stealthcopter/deepce/), a vulnerability scanner.  
+* [grype](https://github.com/anchore/grype), a vulnerability scanner.  
+* [WhaleScan](https://github.com/nccgroup/whalescan), scans windows containers.
 
 ## Electron
-
 [view-source:](https://twitter.com/HusseiN98D/status/1325464364569276417) isn't necessarily blocked like `file://` is. Perhaps the app even uses its own [custom URI scheme](https://twitter.com/zer0pwn/status/1325581291060826112)?
