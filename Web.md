@@ -10,21 +10,17 @@
 
 
 ## JWT
-
 [Tool](https://github.com/ticarpi/jwt_tool)
 
 ### Public key mixup
-[Tell me more](https://blog.silentsignal.eu/2021/02/08/abusing-jwt-public-keys-without-the-public-key/)
-
+[Tell me more](https://blog.silentsignal.eu/2021/02/08/abusing-jwt-public-keys-without-the-public-key/)  
 [Tool](https://github.com/silentsignal/rsa_sign2n)
 
 If a JWT uses RS256, the backend can be tricked into validating with HS256 instead. A HS256 JWT is signed with the _public_ key, which can perhaps be deduced from a few samples of RS256 JWTs.
 
 ## HTTP Response Splitting
-[Tell me more](https://owasp.org/www-community/attacks/HTTP_Response_Splitting)
-
-[Tool](https://github.com/ryandamour/crlfmap)
-
+[Tell me more](https://owasp.org/www-community/attacks/HTTP_Response_Splitting)  
+[Tool](https://github.com/ryandamour/crlfmap)  
 [Tool](https://github.com/dwisiswant0/crlfuzz)
 
 Unvalidated user input leaks into the early parts of a HTTP response. The attacker can inject CRLF, allowing them to control the rest of the response, including additional headers and content.
