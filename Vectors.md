@@ -15,10 +15,8 @@ C++ objects with inheritances start with a `vtable` pointer. If you can control 
 [This writeup](https://gist.github.com/farazsth98/19cc2268311e248502168b1eb52502f9) shows how a Use-After-Free bug can be exploited this way.
 
 ### vtables of `FILE*` objects
-[Tell me more](https://dhavalkapil.com/blogs/FILE-Structure-Exploitation/)
-
-[A writeup](https://ctftime.org/writeup/18765)
-
+[Tell me more](https://dhavalkapil.com/blogs/FILE-Structure-Exploitation/)  
+[A writeup](https://ctftime.org/writeup/18765)  
 [A broken writeup](https://blog.jsec.xyz/ctf-write-up/2021/01/03/TetCTF-babyformat-write-up.html)
 
 The opaque `FILE*` type points to an internal object which has a vtable-ish thing.
@@ -30,8 +28,7 @@ There are some function pointers here, which get called to clean up after closin
 
 
 ### Function pointers in `__IO_STR_FIELDS`
-[Tell me more](https://sourceware.org/bugzilla/show_bug.cgi?id=23236)
-
+[Tell me more](https://sourceware.org/bugzilla/show_bug.cgi?id=23236)  
 [Patch](https://github.com/bminor/glibc/commit/4e8a6346cd3da2d88bbad745a1769260d36f2783#diff-379a18f5e20efd52728e4cff64ba0f11a3b17e80f935902205e073e0b0baa141)
 
 glibc before 2.28 had some function pointers which were called by various file handling functions (see patch above) and printf derivates. They were never anything other than `malloc` and `free` or `NULL`, so the devs removed the pointer magic.
@@ -79,8 +76,7 @@ They're just global variables with function pointers in them.
 
 
 ## Hijack the stack of a created pthread
-[Tell me more](http://tukan.farm/2016/07/27/munmap-madness/)
-
+[Tell me more](http://tukan.farm/2016/07/27/munmap-madness/)  
 [A writeup](https://blog.dragonsector.pl/2017/03/0ctf-2017-uploadcenter-pwn-523.html)
 
 The system allocates stack memory for new pthreads using `mmap`. It has a somewhat predictable behavior, so you may be able to double-free so that the same memory gets allocated both as a stack space and as user data space. Write whatever you want on that stack and run free!
