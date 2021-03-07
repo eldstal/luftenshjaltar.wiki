@@ -5,14 +5,15 @@ CTF challenges are usually pretty close to minimal working examples of some spec
 [Tell me more](Heap)
 
 There's no reason to allow this if it isn't for heap manipulation.
+This can also apply to the `std::` containers in C++ programs, they do some reallocation behind the scenes.
 
 #### pthreads
-[Tell me more](Vectors)
+[Tell me more](Vectors#hijack-the-stack-of-a-created-pthread)
 
 New threads get their stack allocated with mmap, and it may or may not be possible to double-free your way to controlling that space.
 
 #### C++ containers mixed with pointers
-[Tell me more](Vectors)
+[Tell me more](Vectors#forged-c-object)
 
 Containers do dynamic allocation in the background. Pointers to their internals don't stay valid.
 
