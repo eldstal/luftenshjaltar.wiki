@@ -25,6 +25,8 @@ If a JWT uses RS256, the backend can be tricked into validating with HS256 inste
 
 [Tool](https://github.com/ryandamour/crlfmap)
 
+[Tool](https://github.com/dwisiswant0/crlfuzz)
+
 **TODO**: What is this?
 
 ## 40x bypassing
