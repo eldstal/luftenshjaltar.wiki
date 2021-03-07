@@ -1,6 +1,6 @@
 CTF challenges are usually pretty close to minimal working examples of some specific exploit. Here are some things to look out for, and what avenues they may open.
 
-### pwn
+## pwn
 #### User controlled `malloc()` and `free()`
 [Tell me more](Heap)
 
@@ -36,7 +36,12 @@ OK, this one is pretty obvious. It's not a way in, but it's a pretty useful gadg
 #### `union` types
 If the program appears to use unions (i.e. an `int` sharing the space of a `char*` in a structure, for example), this opens up for type confusion.
 
+#### Lots of visible `rand()` output
+[Tool](https://github.com/ALSchwalm/foresight)
 
-### Web
+If you can see a long sequence of pseudo-random numbers, perhaps the internal state of the generator can be reconstructed. This lets you predict upcoming numbers!
+
+
+## Web
 #### "Report to the admin" and similar forms
 This probably means an automated "administrator" will visit some link you can affect. XSS all the way to the bank.
