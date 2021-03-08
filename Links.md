@@ -8,6 +8,8 @@ Anywhere user input is accepted, there's a possibility for format trickery.
 
 [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) has excellent lists of _everything_ from server-side template injections to file traversal paths, etc. Take one of the intruder files and use it in your own scanning tool to quickly evaluate what's open and what's not.
 
+[This cheat sheet](https://github.com/riramar/Web-Attack-Cheat-Sheet) contains a lot of tools and links.
+
 ## Unicode normalization bypass
 [This](https://www.hahwul.com/phoenix/ssrf-open-redirect) page is about open redirects, but contains a neat table of unicode replacements that normalize to numbers and letters.
 
