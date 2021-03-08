@@ -2,6 +2,9 @@
 * [Only ()+[]!](http://www.jsfuck.com/)  
 * [Only +[]{}!$\`](https://portswigger.net/research/executing-non-alphanumeric-javascript-without-parenthesis)
 
+### Unicode shenanigans
+[Of course](https://portswigger.net/research/escaping-javascript-sandboxes-with-parsing-issues)
+
 ### Leaks
 A function's `.toString()` renders its full source code, _including comments_!
 ```js
