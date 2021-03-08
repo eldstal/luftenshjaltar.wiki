@@ -64,4 +64,5 @@ Maybe `dev.target.com` points to the actual server behind the WAF? Maybe `target
 * [git-dumper](https://github.com/arthaud/git-dumper)
 
 ## XSS
-[Event handlers](https://portswigger.net/web-security/cross-site-scripting/cheat-sheet)
+[Event handlers by tag](https://portswigger.net/web-security/cross-site-scripting/cheat-sheet)  
+[Mutation points](https://twitter.com/FaniMalikHack/status/1353309941197631488?s=20) within an `<a>` tag
