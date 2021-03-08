@@ -41,6 +41,8 @@ Unvalidated user input leaks into the early parts of a HTTP response. The attack
 * [wafalyzer](https://github.com/NeuraLegion/wafalyzer)
 
 ### Bypassing
+[Methodology](https://blog.isec.pl/waf-evasion-techniques/)
+
 #### Find the unprotected server
 [Tell me more](https://delta.navisec.io/a-pentesters-guide-part-5-unmasking-wafs-and-finding-the-source/)  
 [DNS history](https://securitytrails.com/domain/0x00sec.org/dns)  
