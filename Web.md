@@ -41,7 +41,8 @@ Unvalidated user input leaks into the early parts of a HTTP response. The attack
 * [wafalyzer](https://github.com/NeuraLegion/wafalyzer)
 
 ### Bypassing
-[Methodology](https://blog.isec.pl/waf-evasion-techniques/)
+[A Methodology](https://blog.isec.pl/waf-evasion-techniques/)   
+[Some tips](https://labs.secforce.com/posts/bypassing-wafs-web-application-filters/)
 
 #### Mess with the HTTP request
 Pass two different `content-length` headers. Maybe the WAF uses one and the target server uses the other?
