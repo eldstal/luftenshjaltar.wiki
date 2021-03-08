@@ -55,6 +55,8 @@ Set `Content-Type: */*` if certain filetypes (XXE?) are blocked.
 [SSL history](https://crt.sh)  
 [Subdomains](http://dnsdumpster.com/)
 
+[Lilly](https://github.com/Dheerajmadhukar/Lilly) (requires a shodan API key)
+
 Maybe `dev.target.com` points to the actual server behind the WAF? Maybe `target.com` _used to_ point straight to the server, and the server is still the same?
 
 ## NoSQL injection
