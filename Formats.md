@@ -33,10 +33,13 @@ _Yes, officer_, that's a GIF I'm uploading. Oh, but it's also PHP code.
 Different parsers deal with special cases differently. Perhaps if an app uses one library for parsing and a different one for parsing+validation, you can bypass validation by duplicating keys?
 
 ## XML
-Different XML-based formats have their own cavities.
+Different XML-based formats have their own cavities. Can the schema be bypassed to include dangerous elements?
 
-* [XXE](https://owasp.org/www-community/vulnerabilities/XML_External_Entity_(XXE)_Processing): Can the XML "import" external resources?
-* Can the schema be bypassed to include dangerous elements?
+### XXE
+[Tell me more](https://owasp.org/www-community/vulnerabilities/XML_External_Entity_(XXE)_Processing)  
+[Work on it](https://gosecure.github.io/xxe-workshop/)
+
+Can the XML "import" external resources?
 
 ## CSV
 
