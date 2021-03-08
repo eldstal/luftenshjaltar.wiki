@@ -10,3 +10,10 @@ function a() {
 }
 console.log(a.toString());
 ```
+
+### Exfiltration
+
+#### Change the DOM inside an iframe
+[Technique](https://research.securitum.com/marginwidth-marginheight-the-unexpected-cross-origin-communication-channel/)
+
+The host page isn't supposed to communicate with other domains. If you spawn an `iframe` and change some DOM in the host, it will be inherited in the guest. Oops.
