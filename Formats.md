@@ -4,6 +4,11 @@ A couple of things to look out for:
   1. Is any data parsed multiple times, using different methods?
   2. Is any of the data part of a _turing complete configuration language_ ?
 
+## Polyglots
+[Tell me more](Reversing#polyglots)
+
+They can use polyglots to hide their code. We can use polyglots to bypass type checks. _Yes, officer_, that's a GIF I'm uploading. Oh, but it's also PHP code.
+
 ## JSON
 [Tell me more](https://labs.bishopfox.com/tech-blog/an-exploration-of-json-interoperability-vulnerabilities)
 
