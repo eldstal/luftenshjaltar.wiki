@@ -42,7 +42,7 @@ Unvalidated user input leaks into the early parts of a HTTP response. The attack
 [SSL history](https://crt.sh)  
 [Subdomains](http://dnsdumpster.com/)
 
-Maybe `dev.target.com` points to the actual server behind the WAF? Maybe `target.com` _used to_ point straight to the server, and the server is still the same?.
+Maybe `dev.target.com` points to the actual server behind the WAF? Maybe `target.com` _used to_ point straight to the server, and the server is still the same?
 
 ## NoSQL injection
 [Tool](https://github.com/Charlie-belmer/nosqli)
