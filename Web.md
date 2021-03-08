@@ -31,6 +31,9 @@ Unvalidated user input leaks into the early parts of a HTTP response. The attack
 * [4-ZERO-3](https://github.com/Dheerajmadhukar/4-ZERO-3)
 * [403fuzzer](https://github.com/intrudir/403fuzzer)
 
+## CORS misconfiguration
+[Tool](https://github.com/s0md3v/Corsy)
+
 ## WAF
 ### Identification
 * [wafalyzer](https://github.com/NeuraLegion/wafalyzer)
