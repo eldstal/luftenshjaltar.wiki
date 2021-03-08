@@ -35,6 +35,15 @@ Unvalidated user input leaks into the early parts of a HTTP response. The attack
 ### Identification
 * [wafalyzer](https://github.com/NeuraLegion/wafalyzer)
 
+### Bypassing
+#### Find the unprotected server
+[Tell me more](https://delta.navisec.io/a-pentesters-guide-part-5-unmasking-wafs-and-finding-the-source/)  
+[DNS history](https://securitytrails.com/domain/0x00sec.org/dns)  
+[SSL history](https://crt.sh)  
+[Subdomains](http://dnsdumpster.com/)
+
+Maybe `dev.target.com` points to the actual server behind the WAF? Maybe `target.com` _used to_ point straight to the server, and the server is still the same?.
+
 ## NoSQL injection
 [Tool](https://github.com/Charlie-belmer/nosqli)
 
