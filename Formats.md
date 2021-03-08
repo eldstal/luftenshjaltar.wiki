@@ -48,10 +48,15 @@ Even something this simple has multiple dialects and varieties. Mess around with
 
 Domain name filters can sometimes be bypassed by unicode normalization exploits (see above).
 
-There are many less-common IP address formats. Try them!  
+Also try these IP tricks:
+
+## IP address
 [Twitter thread](https://twitter.com/dave_universetf/status/1342685822286360576)  
 [Blog post](https://blog.dave.tf/post/ip-addr-parsing/)  
 [Another Blog post](https://ma.ttias.be/theres-more-than-one-way-to-write-an-ip-address/)
+
+There are many less-common IP address formats. Try them.
+
 
 
 
