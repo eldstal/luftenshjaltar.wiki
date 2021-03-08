@@ -3,7 +3,7 @@
 * .htaccess
 * API endpoints called by javascript/etc
 
-## Sneaky techniquy
+## Sneaky techniky
 * Does the server support `HTTP PUT`?
 * Do all API endpoints actually verify authentication?
   * Missing auth parameters?
