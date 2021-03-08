@@ -13,6 +13,6 @@
 # Other stuff
 [Hints](Hints) of what the challenge author intends.  
 [Sandbox Escape](Escape)  
-[Privilege Escalation)(Escalation)  
+[Privilege Escalation](Escalation)  
 [Reverse Engineering](Reversing)  
 [External Links](Links)
