@@ -47,6 +47,8 @@ Unvalidated user input leaks into the early parts of a HTTP response. The attack
 #### Mess with the HTTP request
 Pass two different `content-length` headers. Maybe the WAF uses one and the target server uses the other?
 
+Set `Content-Type: */*` if certain filetypes (XXE?) are blocked.
+
 #### Find the unprotected server
 [Tell me more](https://delta.navisec.io/a-pentesters-guide-part-5-unmasking-wafs-and-finding-the-source/)  
 [DNS history](https://securitytrails.com/domain/0x00sec.org/dns)  
