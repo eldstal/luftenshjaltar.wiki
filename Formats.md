@@ -47,3 +47,6 @@ Even something this simple has multiple dialects and varieties. Mess around with
 [Domain names](https://twitter.com/s0md3v/status/1354733673069694978?s=19) can't contain underscores, except that subdomains certainly can. Neat.
 
 Domain name filters can sometimes be bypassed by unicode normalization exploits (see above).
+
+## PDF
+[Insecure PDF features](https://web-in-security.blogspot.com/2021/01/insecure-features-in-pdfs.html)
