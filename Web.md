@@ -49,6 +49,8 @@ Pass two different `content-length` headers. Maybe the WAF uses one and the targ
 
 Set `Content-Type: */*` if certain filetypes (XXE?) are blocked.
 
+Try a `POST` instead of a `GET`. If the filtering is applied to the requested path but the naughty string is in the parameters...
+
 #### Find the unprotected server
 [Tell me more](https://delta.navisec.io/a-pentesters-guide-part-5-unmasking-wafs-and-finding-the-source/)  
 [DNS history](https://securitytrails.com/domain/0x00sec.org/dns)  
