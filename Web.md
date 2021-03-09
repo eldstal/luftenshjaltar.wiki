@@ -69,7 +69,8 @@ URL-encode some part of your naughty string. Maybe the filter is applied before 
 ## NoSQL injection
 [Tool](https://github.com/Charlie-belmer/nosqli)
 
-## Exposed git data
+## Exposed SCM data
+* [ayfabtu](https://github.com/tautology0/ayfabtu) supports svn, mercurial and git.
 * [GitTools](https://github.com/internetwache/GitTools)
 * [gitjacker](https://github.com/liamg/gitjacker)
 * [git-dumper](https://github.com/arthaud/git-dumper)
