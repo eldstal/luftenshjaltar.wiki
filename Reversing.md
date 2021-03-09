@@ -7,6 +7,7 @@ Here are some tools to identify stuff:
 - [Polyfile](https://github.com/trailofbits/polyfile)
 - `file`
 - [binwalk](https://github.com/ReFirmLabs/binwalk)
+- [Decodify](https://github.com/s0md3v/Decodify) auto-decodes strings using various methods
 
 ## Polyglots
 JAR is zip and zip can be combined with all kinds of stuff.
