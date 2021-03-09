@@ -25,6 +25,16 @@ Macintosh apps can be both Intel and PPC (and presumably ARM now).
 ## Anti-debugging
 Several techniques exist to prevent dynamic analysis. This section needs more info on that.
 
+#### `TracerPid` field from `/proc/self/status` 
+Does `strace` appear to show a different execution than the normal one? If the program reads `/proc/self/status`, that's probably why.
+```
+$ grep TracerPid /proc/self/status
+TracerPid:      0
+
+$ strace grep TracerPid /proc/self/status
+TracerPid:      6553
+```
+
 ## Hidden code
 [Tell me more](http://blog.k3170makan.com/2018/10/introduction-to-elf-format-part-v.html)
 
