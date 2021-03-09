@@ -23,6 +23,8 @@ A method call on an object pointer may be resolved via a vtable, which may be mo
 #### `fork()`
 If some protection is enabled in the child process (for example, seccomp), you may be able to break into the parent process somehow to evade it. Do they communicate? Shared file descriptors? Shared memory? Pipes?
 
+In addition, the processes all share the same pre-initialized random stack cookies and ASLR, so a forking server gives you multiple stabs at those!
+
 #### `printf()` on non-constant format
 There's no reason to `printf(user_input)` unless you're opening up for a format string exploit.
 
