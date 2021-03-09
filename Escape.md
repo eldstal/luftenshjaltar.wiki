@@ -1,5 +1,5 @@
 ## Homebrew shells
-[List for *nix](https://gtfobins.github.io/)  ([Tool](https://github.com/mzfr/go-gtfo))
+[List for *nix](https://gtfobins.github.io/) ([Tool](https://github.com/mzfr/go-gtfo))  
 [List for windows](https://lolbas-project.github.io/)
 
 If the challenge is a homemade shell with some artificial limitations, gtfobins and LOLBAS list myriad ways to escape. These aren't vulnerabilities, per se, but intended functionality of applications that are commonly installed.
