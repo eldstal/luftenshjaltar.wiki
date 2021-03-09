@@ -36,7 +36,8 @@ Different parsers deal with special cases differently. Perhaps if an app uses on
 Different XML-based formats have their own cavities. Can the schema be bypassed to include dangerous elements?
 
 ### XXE
-[Tell me more](https://owasp.org/www-community/vulnerabilities/XML_External_Entity_(XXE)_Processing)  
+[Tell me more](https://blog.cobalt.io/how-to-execute-an-xml-external-entity-injection-xxe-5d5c262d5b16)  
+[Tell me even _more_](https://owasp.org/www-community/vulnerabilities/XML_External_Entity_(XXE)_Processing)  
 [Work on it](https://gosecure.github.io/xxe-workshop/)
 
 Can the XML "import" external resources?
