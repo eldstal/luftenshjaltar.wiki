@@ -75,6 +75,9 @@ URL-encode some part of your naughty string. Maybe the filter is applied before 
 * [gitjacker](https://github.com/liamg/gitjacker)
 * [git-dumper](https://github.com/arthaud/git-dumper)
 
+## CSP
+[Evasion techniques](https://cspscanner.com/csp-bypasses)
+
 ## SSRF
 [What to do with a blind SSRF](https://blog.assetnote.io/2021/01/13/blind-ssrf-chains/)
 
