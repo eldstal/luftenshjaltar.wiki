@@ -1,3 +1,5 @@
+[OWASP Web Security Testing guide](https://owasp.org/www-project-web-security-testing-guide/)
+
 ## Enumeration
 [Tool](https://github.com/michelin/ChopChop)
 
