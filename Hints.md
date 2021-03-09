@@ -45,3 +45,5 @@ If you can see a long sequence of pseudo-random numbers, perhaps the internal st
 ## Web
 #### "Report to the admin" and similar forms
 This probably means an automated "administrator" will visit some link you can affect. XSS all the way to the bank.
+
+Actually, if it's a forum-type application, try and see if any bots visit your links.
