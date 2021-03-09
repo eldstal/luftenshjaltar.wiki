@@ -59,6 +59,11 @@ Set `Content-Type: */*` if certain filetypes (XXE?) are blocked.
 
 Maybe `dev.target.com` points to the actual server behind the WAF? Maybe `target.com` _used to_ point straight to the server, and the server is still the same?
 
+#### Bypass blocklists
+URL-encode some part of your naughty string. Maybe the filter is applied before decoding?
+
+[Try multiple layers of encoding](https://www.redtimmy.com/how-to-hack-a-company-by-circumventing-its-waf-for-fun-and-profit-part-2/), strange as it may sound.
+
 ## NoSQL injection
 [Tool](https://github.com/Charlie-belmer/nosqli)
 
